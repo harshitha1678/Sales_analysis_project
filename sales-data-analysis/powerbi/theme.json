@@ -1,0 +1,38 @@
+{
+  "name": "Sales Analytics Corporate Theme",
+  "dataColors": [
+    "#1B365D",
+    "#00A6A6",
+    "#F4A261",
+    "#E76F51",
+    "#2E6F9E",
+    "#2A9D8F",
+    "#64748B",
+    "#94A3B8"
+  ],
+  "background": "#F8FAFC",
+  "foreground": "#0F172A",
+  "tableAccent": "#1B365D",
+  "good": "#2A9D8F",
+  "neutral": "#F4A261",
+  "bad": "#E76F51",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "color": { "solid": { "color": "#FFFFFF" } },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#E2E8F0" } },
+            "radius": 6
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,628 @@
+Customer_Key,Customer_ID,Customer_Segment,Region,Country,City,First_Order_Date,Last_Order_Date,Recency,Frequency,Monetary,RFM_Score,RFM_Segment
+1,CUST-0001,Small Business,Europe,France,Paris,2024-08-06,2026-09-01,119,4,7292.15,10,Loyal Customers
+2,CUST-0002,Consumer,Asia-Pacific,India,Bengaluru,2024-06-25,2026-10-15,75,8,7960.75,11,Loyal Customers
+3,CUST-0003,Small Business,Asia-Pacific,Japan,Tokyo,2024-04-20,2026-10-07,83,14,40099.26,13,Loyal Customers
+4,CUST-0004,Corporate,North America,USA,San Francisco,2025-10-26,2026-11-21,38,2,2964.98,7,New / Promising
+5,CUST-0005,Consumer,Asia-Pacific,Singapore,Singapore,2026-06-17,2026-12-20,9,3,4061.59,10,New / Promising
+6,CUST-0006,Small Business,North America,USA,San Francisco,2024-01-10,2026-12-15,14,11,4584.85,13,Loyal Customers
+7,CUST-0007,Small Business,Asia-Pacific,Japan,Tokyo,2024-10-08,2025-11-25,399,2,939.89,3,Hibernating
+8,CUST-0008,Small Business,North America,USA,New York,2024-06-18,2026-12-06,23,7,7006.05,13,Champions
+9,CUST-0010,Consumer,Europe,France,Paris,2024-03-06,2026-12-19,10,18,13096.13,14,Champions
+10,CUST-0011,Consumer,North America,USA,New York,2024-06-30,2026-09-20,100,4,3723.72,9,Loyal Customers
+11,CUST-0012,Small Business,Asia-Pacific,Japan,Tokyo,2024-05-11,2026-08-21,130,6,2787.03,9,Loyal Customers
+12,CUST-0013,Corporate,North America,Canada,Toronto,2025-08-02,2026-02-15,317,2,4204.24,6,Hibernating
+13,CUST-0014,Small Business,North America,Canada,Toronto,2025-11-14,2026-03-14,290,2,11109.19,7,Hibernating
+14,CUST-0015,Consumer,North America,USA,San Francisco,2026-04-04,2026-04-04,269,1,2611.39,5,Hibernating
+15,CUST-0016,Consumer,Asia-Pacific,Singapore,Singapore,2024-08-07,2026-07-08,174,9,14878.56,11,At Risk
+16,CUST-0017,Corporate,Asia-Pacific,India,Bengaluru,2024-05-21,2026-03-19,285,3,3199.3,6,Hibernating
+17,CUST-0018,Consumer,Latin America,Colombia,Bogota,2024-08-29,2026-02-07,325,7,12547.17,10,At Risk
+18,CUST-0019,Small Business,North America,USA,San Francisco,2024-03-25,2026-11-03,56,13,14831.2,14,Champions
+19,CUST-0020,Corporate,Europe,Germany,Berlin,2024-03-23,2024-06-27,915,2,4786.71,5,Hibernating
+20,CUST-0021,Corporate,North America,Canada,Toronto,2024-10-19,2026-09-17,103,6,1349.1,8,Loyal Customers
+21,CUST-0022,Consumer,Europe,Germany,Berlin,2025-12-13,2025-12-13,381,1,1051.94,3,Hibernating
+22,CUST-0023,Small Business,Latin America,Mexico,Mexico City,2025-04-06,2025-04-06,632,1,2301.87,4,Hibernating
+23,CUST-0024,Small Business,Asia-Pacific,Australia,Sydney,2025-12-25,2026-12-05,24,2,667.51,7,New / Promising
+24,CUST-0025,Small Business,Europe,Netherlands,Amsterdam,2024-06-14,2026-02-03,329,4,3567.44,8,At Risk
+25,CUST-0026,Consumer,Europe,Netherlands,Amsterdam,2024-08-17,2026-10-18,72,2,2344.01,6,Hibernating
+26,CUST-0027,Corporate,Latin America,Mexico,Mexico City,2024-02-06,2026-09-06,114,11,3372.29,11,Loyal Customers
+27,CUST-0028,Consumer,Europe,France,Paris,2025-04-30,2026-12-13,16,3,15456.67,12,New / Promising
+28,CUST-0029,Consumer,North America,USA,San Francisco,2026-12-19,2026-12-19,10,1,146.17,7,New / Promising
+29,CUST-0030,Corporate,North America,USA,New York,2024-02-13,2026-12-22,7,44,38198.14,15,Champions
+30,CUST-0031,Corporate,North America,USA,San Francisco,2024-10-09,2025-11-08,416,3,2288.73,5,Hibernating
+31,CUST-0032,Small Business,North America,USA,San Francisco,2024-10-21,2026-12-20,9,5,3359.78,11,Loyal Customers
+32,CUST-0033,Consumer,North America,Canada,Toronto,2024-03-11,2026-07-28,154,10,13630.63,13,Loyal Customers
+33,CUST-0034,Consumer,Europe,France,Paris,2024-01-18,2026-12-25,4,66,68260.0,15,Champions
+34,CUST-0035,Corporate,Europe,Germany,Berlin,2025-04-20,2026-02-24,308,3,3217.57,7,Hibernating
+35,CUST-0036,Consumer,North America,Canada,Toronto,2024-04-03,2026-11-15,44,6,2841.29,10,Loyal Customers
+36,CUST-0037,Consumer,Europe,UK,London,2024-02-12,2026-08-23,128,7,3096.6,9,Loyal Customers
+37,CUST-0038,Corporate,Latin America,Colombia,Bogota,2024-08-19,2026-04-23,250,2,2156.99,5,Hibernating
+38,CUST-0039,Consumer,Asia-Pacific,India,Bengaluru,2024-05-26,2026-11-18,41,6,5129.6,11,Loyal Customers
+39,CUST-0040,Corporate,Europe,Germany,Berlin,2024-08-11,2025-01-01,727,2,1092.94,3,Hibernating
+40,CUST-0041,Consumer,North America,USA,New York,2025-11-11,2026-12-12,17,6,10883.79,13,Champions
+41,CUST-0042,Small Business,Asia-Pacific,India,Bengaluru,2025-03-26,2026-11-11,48,6,3498.75,11,Loyal Customers
+42,CUST-0043,Corporate,North America,USA,San Francisco,2024-04-13,2026-02-21,311,10,18326.43,12,At Risk
+43,CUST-0044,Consumer,North America,USA,New York,2024-03-29,2025-11-22,402,4,3853.53,7,At Risk
+44,CUST-0045,Small Business,Latin America,Mexico,Mexico City,2024-01-11,2026-09-19,101,11,14575.79,13,Loyal Customers
+45,CUST-0046,Small Business,Europe,Germany,Berlin,2024-03-25,2025-04-26,612,4,3435.44,7,At Risk
+46,CUST-0047,Consumer,Asia-Pacific,Singapore,Singapore,2025-07-15,2025-08-23,493,2,3759.8,5,Hibernating
+47,CUST-0048,Consumer,Europe,Netherlands,Amsterdam,2024-04-19,2026-11-12,47,8,5289.27,11,Loyal Customers
+48,CUST-0049,Corporate,Europe,Germany,Berlin,2024-02-20,2026-12-09,20,12,8903.64,14,Champions
+49,CUST-0050,Consumer,North America,USA,Chicago,2024-08-22,2024-08-22,859,1,171.84,3,Hibernating
+50,CUST-0051,Consumer,North America,USA,San Francisco,2024-04-10,2026-09-11,109,5,1002.93,7,Loyal Customers
+51,CUST-0053,Small Business,North America,Canada,Toronto,2024-12-11,2024-12-11,748,1,25.29,3,Hibernating
+52,CUST-0054,Corporate,Asia-Pacific,Singapore,Singapore,2024-12-28,2024-12-28,731,1,2496.65,4,Hibernating
+53,CUST-0055,Corporate,North America,USA,Chicago,2025-10-17,2026-09-01,119,4,3034.09,8,Loyal Customers
+54,CUST-0056,Small Business,Europe,UK,London,2024-01-10,2026-10-27,63,10,22222.15,14,Champions
+55,CUST-0057,Consumer,Asia-Pacific,Japan,Tokyo,2024-10-29,2026-05-02,241,4,1515.81,7,At Risk
+56,CUST-0058,Corporate,Asia-Pacific,Australia,Sydney,2024-12-23,2026-11-05,54,3,3882.83,9,New / Promising
+57,CUST-0059,Consumer,Europe,UK,London,2025-09-28,2026-11-16,43,4,1804.04,9,Loyal Customers
+58,CUST-0060,Consumer,Europe,Germany,Berlin,2024-11-23,2025-08-01,515,2,8031.91,6,Hibernating
+59,CUST-0061,Corporate,Latin America,Brazil,Sao Paulo,2024-02-07,2026-05-25,218,4,672.74,6,At Risk
+60,CUST-0062,Corporate,Asia-Pacific,India,Bengaluru,2025-02-15,2025-02-15,682,1,983.29,3,Hibernating
+61,CUST-0063,Corporate,Asia-Pacific,Australia,Sydney,2025-11-28,2026-03-02,302,2,1950.88,5,Hibernating
+62,CUST-0064,Small Business,Latin America,Colombia,Bogota,2024-09-29,2026-10-01,89,3,1855.8,7,Hibernating
+63,CUST-0065,Corporate,Asia-Pacific,India,Bengaluru,2025-01-14,2026-10-27,63,3,906.19,7,New / Promising
+64,CUST-0066,Corporate,North America,USA,Chicago,2024-10-08,2026-09-15,105,2,244.79,5,Hibernating
+65,CUST-0068,Consumer,North America,USA,San Francisco,2026-07-03,2026-09-29,91,2,2057.17,6,Hibernating
+66,CUST-0069,Consumer,Europe,France,Paris,2024-01-03,2026-10-31,59,26,42264.66,14,Champions
+67,CUST-0070,Consumer,Latin America,Colombia,Bogota,2024-03-28,2026-09-02,118,5,5257.89,9,Loyal Customers
+68,CUST-0071,Consumer,Europe,France,Paris,2024-11-30,2025-06-22,555,2,11547.64,6,Hibernating
+69,CUST-0072,Consumer,Europe,France,Paris,2024-03-18,2026-10-20,70,9,4423.67,10,Loyal Customers
+70,CUST-0073,Small Business,North America,USA,Chicago,2025-07-20,2026-10-02,88,2,1388.49,5,Hibernating
+71,CUST-0074,Consumer,Latin America,Mexico,Mexico City,2025-10-21,2026-11-09,50,3,1110.39,7,New / Promising
+72,CUST-0075,Consumer,North America,USA,San Francisco,2025-03-22,2025-03-22,647,1,3002.06,4,Hibernating
+73,CUST-0076,Consumer,North America,Canada,Toronto,2024-09-30,2026-01-13,350,2,3446.95,6,Hibernating
+74,CUST-0077,Consumer,North America,Canada,Toronto,2024-04-08,2026-10-03,87,6,5375.4,10,Loyal Customers
+75,CUST-0078,Corporate,North America,USA,New York,2024-08-20,2026-09-03,117,4,3303.32,9,Loyal Customers
+76,CUST-0079,Corporate,Europe,Germany,Berlin,2024-07-07,2026-09-21,99,4,4599.61,9,Loyal Customers
+77,CUST-0080,Small Business,Europe,Netherlands,Amsterdam,2024-09-18,2026-12-20,9,12,25926.87,15,Champions
+78,CUST-0081,Corporate,North America,Canada,Toronto,2026-05-28,2026-05-28,215,1,4688.43,6,Hibernating
+79,CUST-0082,Consumer,North America,USA,San Francisco,2024-03-18,2026-10-19,71,4,2222.4,8,Loyal Customers
+80,CUST-0084,Consumer,Europe,Netherlands,Amsterdam,2024-04-02,2026-11-20,39,30,57353.27,14,Champions
+81,CUST-0085,Consumer,North America,USA,New York,2025-05-22,2026-09-05,115,3,5197.84,8,Hibernating
+82,CUST-0086,Consumer,Asia-Pacific,India,Bengaluru,2024-04-26,2026-12-19,10,20,21017.86,15,Champions
+83,CUST-0087,Corporate,North America,USA,Chicago,2024-06-09,2026-12-26,3,36,77126.02,15,Champions
+84,CUST-0088,Corporate,North America,Canada,Toronto,2024-12-21,2026-06-22,190,4,3722.81,8,At Risk
+85,CUST-0089,Consumer,Europe,Germany,Berlin,2024-05-03,2026-10-15,75,5,2956.04,8,Loyal Customers
+86,CUST-0090,Corporate,Europe,UK,London,2024-12-23,2025-06-28,549,2,1766.28,4,Hibernating
+87,CUST-0091,Consumer,North America,USA,New York,2025-11-09,2025-11-09,415,1,274.64,3,Hibernating
+88,CUST-0092,Corporate,North America,USA,New York,2024-09-10,2024-09-10,840,1,5887.26,5,Hibernating
+89,CUST-0093,Consumer,Asia-Pacific,Singapore,Singapore,2024-05-23,2026-02-12,320,5,3224.05,8,At Risk
+90,CUST-0094,Consumer,North America,USA,New York,2024-03-06,2026-11-05,54,10,14062.0,14,Champions
+91,CUST-0095,Consumer,Europe,Netherlands,Amsterdam,2024-06-10,2026-10-11,79,5,4655.46,9,Loyal Customers
+92,CUST-0096,Corporate,Europe,Netherlands,Amsterdam,2024-07-16,2026-11-21,38,6,5010.31,11,Loyal Customers
+93,CUST-0097,Consumer,North America,USA,San Francisco,2025-03-03,2025-03-03,666,1,927.55,3,Hibernating
+94,CUST-0098,Consumer,Europe,Netherlands,Amsterdam,2024-01-20,2026-12-19,10,19,9974.62,14,Champions
+95,CUST-0099,Consumer,Asia-Pacific,India,Bengaluru,2024-05-20,2024-05-26,947,2,515.31,3,Hibernating
+96,CUST-0100,Small Business,Asia-Pacific,India,Bengaluru,2025-06-13,2026-04-10,263,3,1056.66,5,Hibernating
+97,CUST-0101,Small Business,North America,USA,San Francisco,2024-01-09,2026-11-11,48,4,2075.57,9,Loyal Customers
+98,CUST-0102,Corporate,North America,USA,New York,2025-10-25,2026-07-17,165,3,859.14,6,Hibernating
+99,CUST-0103,Consumer,North America,USA,Chicago,2025-09-04,2026-06-15,197,2,734.84,4,Hibernating
+100,CUST-0104,Small Business,Europe,Germany,Berlin,2024-02-13,2026-12-17,12,15,20661.87,15,Champions
+101,CUST-0105,Small Business,Asia-Pacific,Australia,Sydney,2024-01-07,2026-05-27,216,4,3477.07,8,At Risk
+102,CUST-0106,Corporate,North America,USA,San Francisco,2025-05-01,2026-10-03,87,9,6760.31,11,Loyal Customers
+103,CUST-0107,Consumer,North America,USA,Chicago,2024-03-03,2026-08-08,143,11,16343.2,13,Loyal Customers
+104,CUST-0108,Consumer,Latin America,Brazil,Sao Paulo,2026-06-10,2026-06-10,202,1,80.72,4,Hibernating
+105,CUST-0109,Consumer,North America,USA,Chicago,2024-03-29,2026-07-09,173,9,45662.72,11,At Risk
+106,CUST-0110,Small Business,Europe,UK,London,2024-05-09,2025-12-02,392,6,20266.54,10,At Risk
+107,CUST-0111,Consumer,Asia-Pacific,Japan,Tokyo,2024-12-20,2024-12-20,739,1,153.58,3,Hibernating
+108,CUST-0112,Consumer,North America,USA,Chicago,2024-02-24,2026-10-25,65,11,16960.12,13,Loyal Customers
+109,CUST-0113,Consumer,North America,USA,San Francisco,2024-01-19,2026-04-12,261,5,6416.91,9,At Risk
+110,CUST-0114,Corporate,North America,USA,New York,2024-05-23,2024-05-23,950,1,338.28,3,Hibernating
+111,CUST-0115,Consumer,Latin America,Colombia,Bogota,2024-02-18,2026-12-19,10,40,46258.77,15,Champions
+112,CUST-0116,Small Business,North America,USA,Chicago,2024-06-13,2025-09-27,458,5,7794.75,8,At Risk
+113,CUST-0117,Corporate,North America,USA,San Francisco,2024-02-24,2026-06-11,201,10,14051.56,12,At Risk
+114,CUST-0118,Corporate,North America,USA,Chicago,2025-03-01,2025-11-19,405,2,932.92,3,Hibernating
+115,CUST-0119,Consumer,North America,USA,San Francisco,2024-01-05,2026-12-13,16,10,11443.94,14,Champions
+116,CUST-0120,Corporate,Europe,UK,London,2025-07-05,2026-05-10,233,2,9771.0,7,Hibernating
+117,CUST-0121,Corporate,North America,USA,Chicago,2025-03-03,2026-12-25,4,3,12069.37,11,New / Promising
+118,CUST-0122,Corporate,Europe,Germany,Berlin,2024-01-13,2026-07-17,165,3,3269.58,7,Hibernating
+119,CUST-0123,Consumer,Europe,Germany,Berlin,2024-07-18,2026-05-02,241,7,3587.76,9,At Risk
+120,CUST-0124,Consumer,Asia-Pacific,Singapore,Singapore,2024-01-31,2026-12-11,18,41,36976.09,15,Champions
+121,CUST-0125,Consumer,North America,USA,San Francisco,2024-07-08,2026-12-26,3,6,6303.24,13,Champions
+122,CUST-0126,Corporate,Asia-Pacific,Japan,Tokyo,2024-07-25,2024-12-06,753,2,3950.05,5,Hibernating
+123,CUST-0127,Consumer,Europe,UK,London,2025-08-19,2026-09-11,109,2,5708.18,7,Hibernating
+124,CUST-0128,Consumer,North America,USA,San Francisco,2024-12-02,2025-08-03,513,2,321.51,3,Hibernating
+125,CUST-0129,Consumer,Asia-Pacific,India,Bengaluru,2024-03-09,2026-12-15,14,26,26415.24,15,Champions
+126,CUST-0130,Corporate,Asia-Pacific,Australia,Sydney,2025-02-22,2025-02-22,675,1,5875.2,5,Hibernating
+127,CUST-0131,Consumer,North America,Canada,Toronto,2024-11-26,2025-07-12,535,2,11061.75,6,Hibernating
+128,CUST-0132,Small Business,Latin America,Colombia,Bogota,2024-04-01,2026-11-23,36,20,24253.23,14,Champions
+129,CUST-0133,Corporate,Europe,Netherlands,Amsterdam,2025-01-09,2026-04-25,248,2,3079.88,5,Hibernating
+130,CUST-0134,Consumer,Europe,UK,London,2026-01-07,2026-12-28,1,2,1545.16,8,New / Promising
+131,CUST-0135,Corporate,Latin America,Brazil,Sao Paulo,2025-05-13,2025-05-13,595,1,1101.86,3,Hibernating
+132,CUST-0136,Consumer,North America,Canada,Toronto,2026-02-07,2026-03-14,290,2,515.64,4,Hibernating
+133,CUST-0138,Corporate,North America,USA,New York,2024-08-07,2026-07-07,175,6,4789.24,9,At Risk
+134,CUST-0139,Small Business,Asia-Pacific,India,Bengaluru,2026-01-19,2026-11-29,30,2,393.4,6,New / Promising
+135,CUST-0140,Consumer,Europe,UK,London,2024-07-01,2024-10-26,794,3,8730.22,7,Hibernating
+136,CUST-0141,Corporate,North America,USA,New York,2024-06-12,2024-06-12,930,1,68.67,3,Hibernating
+137,CUST-0142,Corporate,Europe,Germany,Berlin,2025-04-22,2026-09-19,101,4,9342.25,10,Loyal Customers
+138,CUST-0143,Small Business,North America,Canada,Toronto,2024-11-12,2026-11-12,47,3,1010.04,7,New / Promising
+139,CUST-0144,Corporate,North America,USA,San Francisco,2024-01-08,2026-05-18,225,4,6321.53,9,At Risk
+140,CUST-0145,Corporate,North America,USA,New York,2024-03-18,2026-04-22,251,5,3951.77,8,At Risk
+141,CUST-0146,Consumer,North America,Canada,Toronto,2025-03-03,2026-06-05,207,4,1718.16,7,At Risk
+142,CUST-0147,Consumer,North America,USA,Chicago,2025-04-21,2026-03-23,281,2,3120.44,5,Hibernating
+143,CUST-0148,Corporate,North America,USA,San Francisco,2025-10-18,2025-10-18,437,1,1559.84,4,Hibernating
+144,CUST-0149,Consumer,Asia-Pacific,Japan,Tokyo,2025-05-12,2026-11-21,38,4,1263.33,8,Loyal Customers
+145,CUST-0150,Consumer,Asia-Pacific,Australia,Sydney,2025-12-15,2025-12-15,379,1,2573.15,4,Hibernating
+146,CUST-0151,Small Business,Asia-Pacific,Australia,Sydney,2024-08-31,2026-06-15,197,3,1000.84,5,Hibernating
+147,CUST-0153,Consumer,Asia-Pacific,India,Bengaluru,2024-11-29,2025-11-20,404,3,18592.99,8,Hibernating
+148,CUST-0154,Corporate,Europe,UK,London,2024-01-02,2026-12-13,16,27,57578.95,15,Champions
+149,CUST-0155,Consumer,North America,USA,San Francisco,2024-10-05,2025-10-21,434,7,15520.21,10,At Risk
+150,CUST-0156,Corporate,North America,USA,New York,2025-06-12,2026-11-16,43,4,13014.82,11,Loyal Customers
+151,CUST-0157,Consumer,Asia-Pacific,India,Bengaluru,2024-12-23,2026-12-14,15,5,5800.9,11,Loyal Customers
+152,CUST-0158,Corporate,North America,USA,New York,2024-04-21,2026-12-26,3,7,6454.0,13,Champions
+153,CUST-0159,Corporate,Europe,Netherlands,Amsterdam,2024-03-02,2026-12-08,21,42,62924.28,15,Champions
+154,CUST-0161,Consumer,North America,Canada,Toronto,2024-08-13,2026-08-14,137,4,1659.45,8,Loyal Customers
+155,CUST-0162,Small Business,North America,USA,New York,2024-08-30,2026-09-01,119,4,3561.79,9,Loyal Customers
+156,CUST-0163,Consumer,Latin America,Colombia,Bogota,2025-01-25,2026-12-11,18,2,4192.65,9,New / Promising
+157,CUST-0164,Consumer,Europe,Netherlands,Amsterdam,2024-01-12,2026-11-26,33,19,24620.24,14,Champions
+158,CUST-0165,Corporate,North America,Canada,Toronto,2024-03-22,2026-06-05,207,4,1229.91,6,At Risk
+159,CUST-0167,Small Business,Asia-Pacific,Australia,Sydney,2024-05-10,2026-12-06,23,9,9764.65,13,Champions
+160,CUST-0168,Small Business,Europe,Germany,Berlin,2024-04-06,2026-06-12,200,4,4107.55,8,At Risk
+161,CUST-0169,Consumer,Europe,Germany,Berlin,2024-02-24,2026-12-15,14,7,7618.78,13,Champions
+162,CUST-0170,Small Business,North America,USA,Chicago,2024-01-18,2026-12-01,28,5,3334.21,10,Loyal Customers
+163,CUST-0171,Consumer,North America,USA,New York,2024-03-06,2026-11-12,47,17,23680.79,14,Champions
+164,CUST-0172,Corporate,Europe,UK,London,2024-01-25,2026-09-29,91,9,15613.35,12,Loyal Customers
+165,CUST-0173,Consumer,North America,USA,Chicago,2024-04-08,2025-05-23,585,2,1359.65,3,Hibernating
+166,CUST-0174,Small Business,Asia-Pacific,Australia,Sydney,2024-04-20,2024-04-20,983,1,365.2,3,Hibernating
+167,CUST-0175,Consumer,Asia-Pacific,India,Bengaluru,2024-08-29,2026-08-05,146,15,5891.21,12,Loyal Customers
+168,CUST-0176,Consumer,North America,USA,Chicago,2024-12-28,2025-11-16,408,2,796.57,3,Hibernating
+169,CUST-0177,Consumer,Europe,Netherlands,Amsterdam,2024-03-20,2026-09-06,114,13,20081.79,13,Loyal Customers
+170,CUST-0178,Small Business,North America,Canada,Toronto,2026-03-29,2026-03-29,275,1,146.31,4,Hibernating
+171,CUST-0179,Small Business,Asia-Pacific,India,Bengaluru,2024-09-15,2026-12-16,13,11,12297.57,14,Champions
+172,CUST-0180,Corporate,North America,USA,Chicago,2024-02-19,2026-11-13,46,5,7219.14,11,Loyal Customers
+173,CUST-0181,Small Business,Europe,Germany,Berlin,2024-02-21,2026-12-21,8,54,64584.64,15,Champions
+174,CUST-0182,Small Business,Europe,Netherlands,Amsterdam,2024-05-31,2026-07-20,162,5,6991.17,10,Loyal Customers
+175,CUST-0184,Consumer,Asia-Pacific,Australia,Sydney,2024-02-01,2025-06-21,556,2,1621.01,4,Hibernating
+176,CUST-0185,Small Business,Asia-Pacific,Japan,Tokyo,2026-05-12,2026-11-25,34,4,2726.69,9,Loyal Customers
+177,CUST-0186,Corporate,Europe,Netherlands,Amsterdam,2024-03-25,2026-11-08,51,30,31979.01,14,Champions
+178,CUST-0187,Consumer,Asia-Pacific,Australia,Sydney,2026-06-19,2026-11-19,40,3,3209.17,8,New / Promising
+179,CUST-0188,Consumer,Latin America,Brazil,Sao Paulo,2024-02-09,2026-04-26,247,6,5890.58,9,At Risk
+180,CUST-0189,Corporate,Europe,France,Paris,2024-03-18,2026-09-29,91,8,7725.11,11,Loyal Customers
+181,CUST-0190,Consumer,Europe,Netherlands,Amsterdam,2024-01-26,2026-12-17,12,6,5031.46,12,Loyal Customers
+182,CUST-0191,Small Business,North America,USA,Chicago,2024-01-01,2026-12-22,7,10,8918.91,14,Champions
+183,CUST-0192,Consumer,Asia-Pacific,Australia,Sydney,2024-06-05,2026-12-26,3,9,21088.28,14,Champions
+184,CUST-0193,Consumer,Europe,UK,London,2024-10-02,2026-12-12,17,6,6795.83,13,Champions
+185,CUST-0194,Small Business,Europe,Germany,Berlin,2024-03-07,2026-12-22,7,6,10163.32,13,Champions
+186,CUST-0195,Consumer,North America,USA,Chicago,2024-03-30,2026-08-26,125,6,3966.72,10,Loyal Customers
+187,CUST-0196,Consumer,Asia-Pacific,Australia,Sydney,2024-06-07,2026-09-08,112,7,4366.52,10,Loyal Customers
+188,CUST-0197,Corporate,Europe,France,Paris,2024-06-22,2026-06-16,196,5,3120.26,7,At Risk
+189,CUST-0198,Small Business,Asia-Pacific,India,Bengaluru,2024-06-20,2026-08-15,136,4,6183.39,10,Loyal Customers
+190,CUST-0199,Consumer,North America,USA,Chicago,2024-07-13,2026-10-09,81,7,17082.53,12,Loyal Customers
+191,CUST-0200,Consumer,Latin America,Mexico,Mexico City,2024-05-22,2026-10-30,60,15,16049.06,14,Champions
+192,CUST-0201,Small Business,North America,USA,San Francisco,2024-12-14,2026-12-02,27,3,812.33,7,New / Promising
+193,CUST-0202,Small Business,North America,Canada,Toronto,2024-05-17,2026-11-05,54,4,1849.21,9,Loyal Customers
+194,CUST-0203,Corporate,Asia-Pacific,Singapore,Singapore,2024-12-13,2026-09-21,99,5,11344.12,10,Loyal Customers
+195,CUST-0204,Consumer,Latin America,Mexico,Mexico City,2025-01-22,2026-10-28,62,5,9368.23,11,Loyal Customers
+196,CUST-0205,Consumer,North America,USA,New York,2024-02-13,2026-11-30,29,4,4098.78,10,Loyal Customers
+197,CUST-0206,Consumer,Europe,France,Paris,2024-01-05,2026-11-28,31,14,14527.88,14,Champions
+198,CUST-0207,Consumer,Asia-Pacific,Australia,Sydney,2024-02-06,2026-12-27,2,31,51873.42,15,Champions
+199,CUST-0208,Corporate,Asia-Pacific,Singapore,Singapore,2024-04-14,2026-07-14,168,5,1956.02,7,At Risk
+200,CUST-0209,Consumer,North America,USA,San Francisco,2024-11-27,2026-05-02,241,2,1780.85,5,Hibernating
+201,CUST-0210,Corporate,Europe,France,Paris,2024-06-30,2026-10-04,86,7,28020.9,12,Loyal Customers
+202,CUST-0211,Corporate,Asia-Pacific,India,Bengaluru,2025-05-22,2026-04-11,262,2,531.92,4,Hibernating
+203,CUST-0214,Small Business,Europe,France,Paris,2024-02-22,2026-11-11,48,5,2670.89,9,Loyal Customers
+204,CUST-0215,Corporate,North America,USA,San Francisco,2025-03-23,2026-08-27,124,2,227.54,5,Hibernating
+205,CUST-0216,Corporate,Latin America,Colombia,Bogota,2024-10-20,2026-11-18,41,7,20591.01,13,Champions
+206,CUST-0217,Consumer,Asia-Pacific,Japan,Tokyo,2024-07-09,2026-08-29,122,5,6203.41,10,Loyal Customers
+207,CUST-0218,Consumer,Asia-Pacific,Singapore,Singapore,2024-01-10,2026-11-04,55,5,2137.95,9,Loyal Customers
+208,CUST-0220,Consumer,North America,USA,San Francisco,2024-01-18,2026-06-07,205,8,25246.01,11,At Risk
+209,CUST-0221,Consumer,Asia-Pacific,Australia,Sydney,2024-10-02,2026-04-30,243,5,10463.92,9,At Risk
+210,CUST-0222,Corporate,North America,Canada,Toronto,2024-03-07,2024-03-07,1027,1,1864.15,4,Hibernating
+211,CUST-0223,Corporate,Latin America,Brazil,Sao Paulo,2026-08-01,2026-08-01,150,1,1177.2,5,Hibernating
+212,CUST-0224,Small Business,North America,USA,Chicago,2025-01-31,2025-04-27,611,2,16012.04,7,Hibernating
+213,CUST-0225,Consumer,Asia-Pacific,Singapore,Singapore,2025-06-22,2026-10-06,84,3,668.33,6,Hibernating
+214,CUST-0226,Small Business,Asia-Pacific,Japan,Tokyo,2024-05-28,2026-07-16,166,6,2207.77,8,At Risk
+215,CUST-0227,Consumer,Europe,Germany,Berlin,2025-07-12,2025-07-12,535,1,12741.98,6,Hibernating
+216,CUST-0228,Corporate,North America,USA,San Francisco,2024-06-03,2026-10-05,85,14,19790.18,13,Loyal Customers
+217,CUST-0229,Corporate,Europe,UK,London,2024-04-02,2026-04-01,272,9,8350.2,10,At Risk
+218,CUST-0230,Consumer,Europe,UK,London,2024-10-07,2026-11-09,50,18,18925.7,14,Champions
+219,CUST-0231,Consumer,Europe,Germany,Berlin,2025-07-15,2026-09-13,107,5,1956.71,8,Loyal Customers
+220,CUST-0232,Consumer,Europe,France,Paris,2024-05-14,2026-12-16,13,11,3141.26,12,Loyal Customers
+221,CUST-0233,Small Business,Latin America,Mexico,Mexico City,2024-04-23,2026-12-23,6,22,15681.61,15,Champions
+222,CUST-0234,Corporate,Europe,Germany,Berlin,2025-03-17,2025-03-17,652,1,432.12,3,Hibernating
+223,CUST-0235,Small Business,North America,USA,San Francisco,2026-10-27,2026-11-18,41,2,4861.42,8,New / Promising
+224,CUST-0238,Small Business,North America,Canada,Toronto,2026-11-01,2026-11-01,58,1,706.1,6,New / Promising
+225,CUST-0239,Consumer,North America,USA,San Francisco,2024-12-24,2026-07-29,153,3,973.31,6,Hibernating
+226,CUST-0240,Consumer,Asia-Pacific,Japan,Tokyo,2024-03-12,2026-03-21,283,4,16701.83,10,At Risk
+227,CUST-0241,Small Business,North America,USA,Chicago,2024-01-06,2026-11-08,51,8,9370.57,12,Champions
+228,CUST-0242,Small Business,Latin America,Colombia,Bogota,2025-03-02,2025-11-15,409,2,4031.34,5,Hibernating
+229,CUST-0244,Corporate,North America,Canada,Toronto,2024-03-04,2026-11-03,56,7,7142.78,12,Champions
+230,CUST-0245,Corporate,Asia-Pacific,Singapore,Singapore,2025-02-04,2026-05-28,215,4,6707.42,9,At Risk
+231,CUST-0246,Small Business,Asia-Pacific,Australia,Sydney,2024-11-02,2026-04-14,259,3,9725.38,8,Hibernating
+232,CUST-0247,Corporate,North America,Canada,Toronto,2025-09-16,2025-09-16,469,1,173.61,3,Hibernating
+233,CUST-0248,Consumer,North America,USA,Chicago,2024-07-23,2026-10-22,68,5,8809.26,10,Loyal Customers
+234,CUST-0249,Consumer,North America,USA,Chicago,2025-03-30,2026-03-08,296,5,3539.58,8,At Risk
+235,CUST-0250,Consumer,Europe,France,Paris,2024-01-12,2026-11-15,44,7,14848.17,13,Champions
+236,CUST-0251,Corporate,Europe,France,Paris,2025-05-06,2026-12-07,22,8,24464.11,14,Champions
+237,CUST-0252,Small Business,North America,USA,New York,2024-01-30,2026-11-03,56,5,3496.37,10,Loyal Customers
+238,CUST-0253,Consumer,North America,Canada,Toronto,2024-08-09,2026-11-01,58,10,13358.36,14,Champions
+239,CUST-0254,Consumer,Europe,UK,London,2024-06-14,2026-12-27,2,10,21764.98,15,Champions
+240,CUST-0255,Consumer,Latin America,Brazil,Sao Paulo,2024-04-16,2026-03-05,299,4,757.54,6,At Risk
+241,CUST-0256,Corporate,Europe,Netherlands,Amsterdam,2025-11-28,2026-12-28,1,3,3663.45,10,New / Promising
+242,CUST-0257,Small Business,Europe,Germany,Berlin,2024-11-23,2026-06-09,203,2,210.1,4,Hibernating
+243,CUST-0258,Consumer,North America,Canada,Toronto,2025-11-16,2025-11-16,408,1,189.41,3,Hibernating
+244,CUST-0259,Consumer,North America,USA,Chicago,2024-03-14,2026-12-26,3,20,33727.85,15,Champions
+245,CUST-0260,Corporate,North America,USA,San Francisco,2024-02-12,2026-11-01,58,6,4750.6,11,Loyal Customers
+246,CUST-0261,Consumer,Asia-Pacific,India,Bengaluru,2025-02-27,2026-06-25,187,3,2315.68,6,Hibernating
+247,CUST-0262,Small Business,Asia-Pacific,Singapore,Singapore,2024-04-02,2026-11-09,50,7,3754.13,11,Loyal Customers
+248,CUST-0263,Consumer,Latin America,Mexico,Mexico City,2024-02-24,2026-07-13,169,7,6114.12,10,At Risk
+249,CUST-0264,Consumer,Latin America,Mexico,Mexico City,2024-01-16,2026-12-11,18,45,31260.6,15,Champions
+250,CUST-0265,Small Business,Latin America,Brazil,Sao Paulo,2024-12-21,2026-09-08,112,4,1968.22,8,Loyal Customers
+251,CUST-0266,Consumer,Latin America,Brazil,Sao Paulo,2025-01-06,2026-07-26,156,2,9059.56,8,Hibernating
+252,CUST-0267,Consumer,North America,USA,Chicago,2024-08-15,2026-11-20,39,12,9127.85,13,Champions
+253,CUST-0268,Consumer,North America,USA,New York,2024-01-01,2026-12-15,14,52,109740.75,15,Champions
+254,CUST-0269,Consumer,North America,USA,San Francisco,2024-05-10,2026-12-11,18,9,6113.2,13,Champions
+255,CUST-0270,Consumer,Europe,UK,London,2025-10-20,2025-10-20,435,1,430.57,3,Hibernating
+256,CUST-0271,Consumer,North America,USA,San Francisco,2024-08-09,2026-12-03,26,8,12436.82,12,Champions
+257,CUST-0272,Consumer,Asia-Pacific,Australia,Sydney,2025-05-03,2025-08-08,508,2,2023.5,4,Hibernating
+258,CUST-0273,Consumer,Europe,UK,London,2024-09-11,2026-08-24,127,5,2236.51,8,Loyal Customers
+259,CUST-0274,Corporate,Europe,France,Paris,2024-02-20,2026-11-23,36,9,4426.06,11,Loyal Customers
+260,CUST-0275,Corporate,North America,USA,San Francisco,2024-01-13,2026-12-25,4,6,5217.15,12,Loyal Customers
+261,CUST-0276,Consumer,North America,USA,San Francisco,2024-03-17,2026-12-24,5,29,51906.7,15,Champions
+262,CUST-0277,Consumer,North America,Canada,Toronto,2024-07-02,2026-03-06,298,3,3747.84,7,Hibernating
+263,CUST-0278,Corporate,Asia-Pacific,Japan,Tokyo,2024-06-16,2026-08-29,122,6,3686.54,10,Loyal Customers
+264,CUST-0280,Small Business,Asia-Pacific,Singapore,Singapore,2024-12-24,2026-10-27,63,4,3910.83,10,Loyal Customers
+265,CUST-0281,Consumer,North America,USA,San Francisco,2024-01-28,2026-10-05,85,29,48579.1,13,Loyal Customers
+266,CUST-0282,Consumer,North America,USA,New York,2025-08-30,2026-08-26,125,3,763.64,6,Hibernating
+267,CUST-0283,Consumer,Europe,UK,London,2024-02-04,2026-04-25,248,3,1032.24,5,Hibernating
+268,CUST-0284,Consumer,Asia-Pacific,India,Bengaluru,2024-02-21,2026-11-04,55,3,1948.1,8,New / Promising
+269,CUST-0285,Corporate,Asia-Pacific,Australia,Sydney,2024-09-08,2026-12-10,19,3,4210.98,10,New / Promising
+270,CUST-0286,Consumer,North America,Canada,Toronto,2026-02-18,2026-12-02,27,3,1102.24,7,New / Promising
+271,CUST-0288,Consumer,North America,Canada,Toronto,2024-10-07,2025-12-26,368,4,7573.07,8,At Risk
+272,CUST-0289,Corporate,Asia-Pacific,Japan,Tokyo,2026-08-06,2026-08-06,145,1,306.64,5,Hibernating
+273,CUST-0290,Consumer,North America,USA,Chicago,2024-05-03,2025-09-16,469,3,24533.7,8,Hibernating
+274,CUST-0291,Small Business,North America,USA,New York,2024-02-16,2026-08-03,148,8,12358.7,11,Loyal Customers
+275,CUST-0292,Consumer,Asia-Pacific,Singapore,Singapore,2024-09-13,2026-12-19,10,7,8175.28,13,Champions
+276,CUST-0293,Small Business,North America,USA,New York,2024-08-23,2026-06-03,209,3,2006.83,6,Hibernating
+277,CUST-0294,Consumer,Europe,Netherlands,Amsterdam,2024-03-27,2025-12-04,390,5,1841.1,6,At Risk
+278,CUST-0295,Small Business,Europe,France,Paris,2024-06-05,2026-11-28,31,15,23056.56,14,Champions
+279,CUST-0296,Small Business,North America,USA,New York,2024-12-07,2026-09-28,92,5,3524.27,9,Loyal Customers
+280,CUST-0297,Small Business,Asia-Pacific,Japan,Tokyo,2024-01-16,2026-12-26,3,4,2876.4,10,Loyal Customers
+281,CUST-0298,Small Business,Asia-Pacific,India,Bengaluru,2024-01-27,2026-12-06,23,31,57005.82,15,Champions
+282,CUST-0299,Small Business,Asia-Pacific,Singapore,Singapore,2024-09-04,2025-11-21,403,2,1993.79,4,Hibernating
+283,CUST-0300,Corporate,North America,USA,San Francisco,2024-03-07,2025-03-03,666,2,2647.08,4,Hibernating
+284,CUST-0301,Small Business,Europe,France,Paris,2024-12-30,2024-12-30,729,1,188.38,3,Hibernating
+285,CUST-0302,Consumer,North America,USA,Chicago,2025-03-10,2026-12-08,21,7,7583.1,13,Champions
+286,CUST-0303,Corporate,North America,USA,New York,2024-02-04,2026-11-03,56,11,7817.45,13,Champions
+287,CUST-0304,Corporate,North America,Canada,Toronto,2025-02-18,2026-06-02,210,3,10603.22,8,Hibernating
+288,CUST-0305,Small Business,Latin America,Colombia,Bogota,2024-11-17,2025-08-05,511,2,4605.81,5,Hibernating
+289,CUST-0306,Corporate,Asia-Pacific,Australia,Sydney,2024-06-24,2026-12-16,13,12,35195.05,15,Champions
+290,CUST-0307,Consumer,Asia-Pacific,Japan,Tokyo,2024-07-29,2026-09-12,108,4,1694.32,8,Loyal Customers
+291,CUST-0308,Corporate,Europe,France,Paris,2024-02-22,2026-02-18,314,2,464.71,4,Hibernating
+292,CUST-0309,Consumer,Europe,UK,London,2024-11-10,2025-11-29,395,4,1147.7,5,At Risk
+293,CUST-0310,Consumer,Europe,Germany,Berlin,2024-11-28,2026-02-05,327,3,2430.9,6,Hibernating
+294,CUST-0311,Corporate,Europe,Germany,Berlin,2024-06-21,2026-03-03,301,3,8005.44,8,Hibernating
+295,CUST-0312,Consumer,Europe,Germany,Berlin,2025-01-17,2026-12-15,14,8,13331.58,13,Champions
+296,CUST-0313,Consumer,North America,USA,New York,2024-01-18,2026-08-15,136,4,2899.32,8,Loyal Customers
+297,CUST-0314,Consumer,North America,USA,New York,2024-01-28,2026-12-26,3,3,543.03,8,New / Promising
+298,CUST-0315,Consumer,Latin America,Colombia,Bogota,2026-02-01,2026-02-01,331,1,130.8,4,Hibernating
+299,CUST-0316,Consumer,Europe,Germany,Berlin,2024-07-04,2026-10-09,81,5,1599.89,8,Loyal Customers
+300,CUST-0317,Consumer,Latin America,Colombia,Bogota,2024-09-16,2025-11-30,394,3,1812.4,5,Hibernating
+301,CUST-0318,Corporate,North America,USA,New York,2025-01-19,2026-11-06,53,3,8041.32,10,New / Promising
+302,CUST-0319,Consumer,Europe,UK,London,2025-01-14,2026-12-28,1,7,6278.3,13,Champions
+303,CUST-0320,Small Business,North America,USA,San Francisco,2024-11-10,2025-04-19,619,2,3551.06,5,Hibernating
+304,CUST-0321,Small Business,North America,USA,New York,2024-08-22,2026-10-27,63,7,7440.74,12,Champions
+305,CUST-0322,Corporate,North America,Canada,Toronto,2024-03-01,2026-11-11,48,5,3282.27,10,Loyal Customers
+306,CUST-0323,Consumer,North America,USA,Chicago,2026-01-16,2026-07-27,155,2,881.44,5,Hibernating
+307,CUST-0324,Corporate,Latin America,Colombia,Bogota,2024-06-07,2026-09-30,90,3,1583.1,7,Hibernating
+308,CUST-0325,Small Business,North America,USA,Chicago,2024-06-21,2026-04-20,253,5,9261.09,9,At Risk
+309,CUST-0326,Corporate,Europe,UK,London,2024-03-21,2026-02-10,322,10,6541.62,11,At Risk
+310,CUST-0327,Small Business,Europe,UK,London,2024-06-22,2026-07-15,167,5,8831.7,9,At Risk
+311,CUST-0328,Corporate,Europe,Germany,Berlin,2024-01-15,2026-12-12,17,5,7621.36,12,Loyal Customers
+312,CUST-0329,Corporate,Europe,Netherlands,Amsterdam,2024-05-22,2026-08-14,137,5,2952.07,8,Loyal Customers
+313,CUST-0330,Consumer,North America,USA,Chicago,2024-01-21,2024-03-15,1019,2,298.33,3,Hibernating
+314,CUST-0331,Corporate,Latin America,Mexico,Mexico City,2024-01-29,2026-10-04,86,4,878.2,7,Loyal Customers
+315,CUST-0332,Consumer,Asia-Pacific,India,Bengaluru,2024-01-24,2024-04-23,980,2,14332.5,7,Hibernating
+316,CUST-0333,Corporate,Asia-Pacific,Japan,Tokyo,2024-04-02,2026-09-01,119,11,14419.32,13,Loyal Customers
+317,CUST-0334,Small Business,Europe,Netherlands,Amsterdam,2024-05-12,2026-11-08,51,14,12404.78,13,Champions
+318,CUST-0335,Consumer,North America,Canada,Toronto,2024-07-28,2026-11-09,50,17,10621.04,13,Champions
+319,CUST-0336,Corporate,Latin America,Mexico,Mexico City,2024-05-26,2026-10-04,86,4,3198.78,8,Loyal Customers
+320,CUST-0337,Consumer,North America,USA,San Francisco,2024-05-05,2026-11-27,32,7,11290.38,12,Champions
+321,CUST-0338,Corporate,North America,USA,Chicago,2024-08-02,2026-11-29,30,6,3107.21,10,Loyal Customers
+322,CUST-0339,Consumer,North America,Canada,Toronto,2024-01-27,2026-11-10,49,3,4701.43,9,New / Promising
+323,CUST-0340,Small Business,Asia-Pacific,Australia,Sydney,2024-03-24,2026-04-15,258,5,3439.97,8,At Risk
+324,CUST-0341,Consumer,Europe,UK,London,2024-08-26,2026-07-12,170,5,1365.43,6,At Risk
+325,CUST-0342,Small Business,Asia-Pacific,Australia,Sydney,2024-11-08,2026-01-28,335,3,3547.64,7,Hibernating
+326,CUST-0343,Small Business,Asia-Pacific,Australia,Sydney,2024-01-12,2026-12-26,3,68,85859.54,15,Champions
+327,CUST-0345,Small Business,Latin America,Mexico,Mexico City,2025-01-27,2025-11-03,421,2,3578.5,5,Hibernating
+328,CUST-0346,Small Business,Europe,UK,London,2024-07-02,2026-12-06,23,3,757.58,8,New / Promising
+329,CUST-0347,Small Business,Europe,France,Paris,2024-05-31,2026-10-13,77,5,2148.04,8,Loyal Customers
+330,CUST-0348,Consumer,North America,USA,San Francisco,2024-11-19,2026-05-05,238,5,1190.3,6,At Risk
+331,CUST-0349,Corporate,Latin America,Colombia,Bogota,2024-11-20,2026-02-24,308,2,411.39,4,Hibernating
+332,CUST-0350,Consumer,North America,USA,Chicago,2026-07-18,2026-07-18,164,1,451.5,5,Hibernating
+333,CUST-0351,Corporate,North America,USA,New York,2025-05-27,2026-12-01,28,2,564.34,6,New / Promising
+334,CUST-0353,Corporate,North America,USA,San Francisco,2024-06-20,2026-10-07,83,12,18936.6,13,Loyal Customers
+335,CUST-0354,Corporate,North America,USA,San Francisco,2024-02-03,2026-09-21,99,18,22369.36,13,Loyal Customers
+336,CUST-0355,Corporate,Europe,UK,London,2025-07-03,2026-12-11,18,5,15792.26,13,Loyal Customers
+337,CUST-0356,Corporate,Europe,Netherlands,Amsterdam,2025-04-06,2026-12-13,16,7,10969.42,13,Champions
+338,CUST-0357,Small Business,Latin America,Brazil,Sao Paulo,2024-09-08,2026-02-14,318,3,4077.05,7,Hibernating
+339,CUST-0358,Small Business,North America,USA,San Francisco,2024-10-01,2026-11-30,29,5,2377.37,9,Loyal Customers
+340,CUST-0359,Corporate,Asia-Pacific,India,Bengaluru,2024-05-29,2026-04-20,253,3,4908.93,7,Hibernating
+341,CUST-0360,Corporate,Europe,Germany,Berlin,2024-02-02,2026-11-04,55,8,5310.43,11,Loyal Customers
+342,CUST-0361,Small Business,Europe,Germany,Berlin,2024-07-27,2026-08-21,130,5,3399.48,9,Loyal Customers
+343,CUST-0362,Consumer,Europe,Germany,Berlin,2026-03-10,2026-05-17,226,2,516.84,4,Hibernating
+344,CUST-0363,Consumer,Europe,France,Paris,2024-12-15,2026-11-15,44,3,10873.17,10,New / Promising
+345,CUST-0364,Consumer,Latin America,Colombia,Bogota,2024-09-26,2026-05-29,214,6,5774.16,9,At Risk
+346,CUST-0365,Corporate,North America,Canada,Toronto,2024-03-16,2024-10-31,789,2,5295.07,5,Hibernating
+347,CUST-0366,Consumer,North America,USA,Chicago,2024-03-30,2026-09-28,92,8,9986.33,11,Loyal Customers
+348,CUST-0367,Small Business,Asia-Pacific,Australia,Sydney,2024-10-30,2025-11-15,409,4,2902.51,6,At Risk
+349,CUST-0368,Corporate,Asia-Pacific,Japan,Tokyo,2024-08-10,2024-08-10,871,1,1369.77,3,Hibernating
+350,CUST-0369,Consumer,North America,USA,San Francisco,2024-12-30,2024-12-30,729,1,410.12,3,Hibernating
+351,CUST-0370,Small Business,Europe,Netherlands,Amsterdam,2025-10-23,2025-10-23,432,1,1560.32,4,Hibernating
+352,CUST-0371,Small Business,Asia-Pacific,Japan,Tokyo,2024-08-16,2026-12-08,21,31,33105.58,15,Champions
+353,CUST-0372,Consumer,Asia-Pacific,Singapore,Singapore,2024-06-01,2026-10-23,67,5,6438.23,10,Loyal Customers
+354,CUST-0373,Consumer,Latin America,Brazil,Sao Paulo,2024-01-24,2026-08-10,141,8,4094.24,10,Loyal Customers
+355,CUST-0374,Consumer,Europe,Germany,Berlin,2024-04-04,2026-12-13,16,66,67776.87,15,Champions
+356,CUST-0375,Consumer,Europe,UK,London,2024-11-22,2025-12-31,363,2,1677.16,5,Hibernating
+357,CUST-0376,Consumer,North America,USA,San Francisco,2024-06-04,2025-05-13,595,3,6677.35,7,Hibernating
+358,CUST-0377,Small Business,Latin America,Mexico,Mexico City,2024-03-11,2026-04-28,245,4,1802.51,7,At Risk
+359,CUST-0378,Consumer,North America,USA,San Francisco,2024-07-14,2026-12-03,26,9,2897.05,10,Loyal Customers
+360,CUST-0379,Consumer,Asia-Pacific,Japan,Tokyo,2025-02-18,2026-11-30,29,4,1786.31,9,Loyal Customers
+361,CUST-0380,Corporate,Europe,Netherlands,Amsterdam,2026-12-27,2026-12-27,2,1,197.04,7,New / Promising
+362,CUST-0381,Corporate,Europe,Netherlands,Amsterdam,2024-12-24,2026-12-11,18,2,2778.42,8,New / Promising
+363,CUST-0382,Small Business,Asia-Pacific,Japan,Tokyo,2024-01-09,2026-12-24,5,133,233949.2,15,Champions
+364,CUST-0383,Small Business,Europe,Netherlands,Amsterdam,2024-05-31,2026-12-07,22,6,2114.09,11,Loyal Customers
+365,CUST-0384,Corporate,Latin America,Mexico,Mexico City,2024-01-04,2026-12-02,27,13,20349.06,14,Champions
+366,CUST-0385,Consumer,Europe,Netherlands,Amsterdam,2025-01-29,2026-12-24,5,10,10676.54,14,Champions
+367,CUST-0386,Small Business,Europe,Netherlands,Amsterdam,2025-01-20,2025-01-20,708,1,617.22,3,Hibernating
+368,CUST-0387,Corporate,North America,USA,San Francisco,2024-12-06,2026-09-26,94,4,2306.91,8,Loyal Customers
+369,CUST-0388,Small Business,Europe,Netherlands,Amsterdam,2024-09-24,2026-10-14,76,17,20582.0,13,Loyal Customers
+370,CUST-0389,Consumer,Europe,Germany,Berlin,2026-04-10,2026-06-10,202,2,437.58,4,Hibernating
+371,CUST-0390,Small Business,North America,USA,Chicago,2024-02-28,2024-11-07,782,3,1371.84,4,Hibernating
+372,CUST-0391,Corporate,North America,USA,San Francisco,2024-01-06,2026-12-26,3,256,384133.68,15,Champions
+373,CUST-0392,Consumer,Asia-Pacific,Singapore,Singapore,2024-07-20,2026-06-29,183,5,4467.47,8,At Risk
+374,CUST-0393,Corporate,Europe,Germany,Berlin,2024-02-08,2026-12-22,7,56,73181.01,15,Champions
+375,CUST-0394,Corporate,Asia-Pacific,India,Bengaluru,2025-07-11,2026-03-23,281,3,5707.72,7,Hibernating
+376,CUST-0395,Consumer,North America,USA,Chicago,2024-07-08,2026-10-08,82,5,1412.54,8,Loyal Customers
+377,CUST-0396,Consumer,North America,USA,San Francisco,2024-01-02,2026-03-07,297,5,3437.43,9,At Risk
+378,CUST-0397,Small Business,North America,Canada,Toronto,2024-05-17,2026-11-05,54,5,4081.56,11,Loyal Customers
+379,CUST-0398,Consumer,Asia-Pacific,Singapore,Singapore,2024-02-09,2026-12-23,6,36,79667.6,15,Champions
+380,CUST-0399,Consumer,Asia-Pacific,Australia,Sydney,2025-10-29,2025-10-29,426,1,1280.07,3,Hibernating
+381,CUST-0400,Consumer,North America,USA,Chicago,2024-03-08,2025-02-27,670,3,2702.8,5,Hibernating
+382,CUST-0401,Consumer,Asia-Pacific,Japan,Tokyo,2024-05-02,2026-09-27,93,12,36028.86,13,Loyal Customers
+383,CUST-0402,Small Business,North America,USA,San Francisco,2026-07-12,2026-12-12,17,2,350.26,7,New / Promising
+384,CUST-0403,Small Business,North America,USA,New York,2025-11-24,2025-11-24,400,1,2016.96,4,Hibernating
+385,CUST-0404,Consumer,North America,USA,San Francisco,2025-01-24,2026-05-07,236,3,3388.98,7,Hibernating
+386,CUST-0405,Small Business,North America,USA,New York,2024-06-07,2026-11-20,39,8,14858.23,13,Champions
+387,CUST-0406,Small Business,Asia-Pacific,Australia,Sydney,2024-04-10,2024-11-04,785,2,3717.08,5,Hibernating
+388,CUST-0407,Consumer,Latin America,Colombia,Bogota,2024-07-24,2026-09-01,119,3,1301.13,6,Hibernating
+389,CUST-0408,Small Business,North America,USA,San Francisco,2024-05-10,2026-04-10,263,2,488.21,4,Hibernating
+390,CUST-0409,Consumer,Europe,UK,London,2024-03-03,2026-09-18,102,4,1620.07,8,Loyal Customers
+391,CUST-0410,Small Business,Asia-Pacific,Singapore,Singapore,2024-07-14,2026-11-24,35,4,1055.1,8,Loyal Customers
+392,CUST-0411,Corporate,Latin America,Colombia,Bogota,2024-10-08,2025-09-15,470,2,1469.98,4,Hibernating
+393,CUST-0412,Corporate,Europe,Germany,Berlin,2024-01-02,2026-12-01,28,16,22367.87,14,Champions
+394,CUST-0413,Consumer,North America,USA,Chicago,2024-10-28,2026-09-22,98,11,7731.28,12,Loyal Customers
+395,CUST-0414,Small Business,Europe,France,Paris,2024-08-24,2024-08-24,857,1,305.94,3,Hibernating
+396,CUST-0415,Consumer,North America,USA,New York,2024-10-13,2026-10-20,70,4,4696.29,9,Loyal Customers
+397,CUST-0416,Consumer,Latin America,Brazil,Sao Paulo,2025-12-03,2026-11-09,50,3,3860.62,9,New / Promising
+398,CUST-0417,Consumer,Europe,UK,London,2024-08-15,2026-12-28,1,5,10963.36,13,Champions
+399,CUST-0418,Small Business,Asia-Pacific,Japan,Tokyo,2025-03-09,2026-11-03,56,5,4167.61,11,Loyal Customers
+400,CUST-0419,Consumer,North America,USA,San Francisco,2024-04-28,2026-07-08,174,5,9014.02,10,At Risk
+401,CUST-0420,Small Business,Europe,Germany,Berlin,2025-08-20,2026-10-23,67,3,3993.99,8,Hibernating
+402,CUST-0422,Consumer,Europe,France,Paris,2024-03-04,2026-12-28,1,39,47102.44,15,Champions
+403,CUST-0423,Consumer,Europe,UK,London,2024-09-07,2026-10-19,71,3,2526.95,7,Hibernating
+404,CUST-0424,Consumer,Latin America,Mexico,Mexico City,2025-04-22,2026-11-10,49,3,986.52,7,New / Promising
+405,CUST-0425,Corporate,Asia-Pacific,Australia,Sydney,2024-09-27,2025-07-30,517,4,3347.78,7,At Risk
+406,CUST-0426,Small Business,North America,Canada,Toronto,2024-01-16,2026-11-24,35,44,70178.72,14,Champions
+407,CUST-0427,Consumer,Europe,UK,London,2024-03-16,2026-10-16,74,7,17242.35,12,Loyal Customers
+408,CUST-0428,Small Business,Europe,Netherlands,Amsterdam,2024-01-07,2026-11-03,56,14,15078.46,14,Champions
+409,CUST-0429,Consumer,Europe,Netherlands,Amsterdam,2025-01-24,2026-05-25,218,4,2406.76,7,At Risk
+410,CUST-0430,Small Business,North America,USA,San Francisco,2024-02-12,2026-11-28,31,3,2367.96,8,New / Promising
+411,CUST-0431,Small Business,North America,USA,San Francisco,2025-04-17,2026-12-23,6,2,350.38,7,New / Promising
+412,CUST-0432,Small Business,Latin America,Colombia,Bogota,2024-05-31,2026-12-13,16,9,6787.27,14,Champions
+413,CUST-0433,Corporate,Latin America,Colombia,Bogota,2024-02-11,2026-05-01,242,6,4840.34,9,At Risk
+414,CUST-0434,Small Business,Asia-Pacific,Japan,Tokyo,2024-03-26,2024-08-14,867,2,273.64,3,Hibernating
+415,CUST-0435,Consumer,Latin America,Colombia,Bogota,2024-08-02,2026-12-26,3,2,3074.32,9,New / Promising
+416,CUST-0436,Consumer,Asia-Pacific,Singapore,Singapore,2024-05-21,2026-12-15,14,26,25282.92,15,Champions
+417,CUST-0437,Consumer,Asia-Pacific,Australia,Sydney,2025-02-10,2025-12-07,387,4,1697.02,6,At Risk
+418,CUST-0438,Corporate,Asia-Pacific,India,Bengaluru,2024-06-14,2026-05-13,230,6,3559.76,9,At Risk
+419,CUST-0439,Corporate,Europe,Netherlands,Amsterdam,2025-01-24,2025-12-19,375,3,1748.37,5,Hibernating
+420,CUST-0440,Corporate,Europe,UK,London,2024-02-13,2026-12-26,3,38,109120.15,15,Champions
+421,CUST-0441,Small Business,North America,USA,New York,2024-06-03,2026-12-23,6,19,8761.83,14,Champions
+422,CUST-0442,Consumer,Europe,France,Paris,2024-01-21,2025-11-21,403,4,1851.1,6,At Risk
+423,CUST-0443,Corporate,North America,USA,New York,2024-02-25,2026-08-13,138,6,5698.53,10,Loyal Customers
+424,CUST-0444,Consumer,North America,USA,Chicago,2025-10-09,2025-12-09,385,2,1070.21,4,Hibernating
+425,CUST-0445,Consumer,Europe,UK,London,2024-03-13,2026-12-21,8,5,2050.24,11,Loyal Customers
+426,CUST-0446,Corporate,Europe,UK,London,2024-03-13,2025-06-01,576,2,3317.15,6,Hibernating
+427,CUST-0447,Small Business,North America,USA,New York,2025-09-18,2026-10-28,62,6,10994.18,12,Champions
+428,CUST-0448,Corporate,Asia-Pacific,India,Bengaluru,2024-06-01,2026-07-27,155,4,3756.25,9,Loyal Customers
+429,CUST-0449,Consumer,Asia-Pacific,Singapore,Singapore,2024-03-30,2026-12-25,4,14,19390.19,15,Champions
+430,CUST-0450,Corporate,North America,USA,Chicago,2024-08-19,2025-07-08,539,3,4463.88,6,Hibernating
+431,CUST-0451,Consumer,North America,USA,San Francisco,2025-12-27,2026-03-23,281,2,4626.81,7,Hibernating
+432,CUST-0452,Small Business,North America,Canada,Toronto,2024-07-05,2025-12-29,365,9,3527.3,10,At Risk
+433,CUST-0453,Corporate,Asia-Pacific,Singapore,Singapore,2024-08-16,2026-10-26,64,6,4353.46,11,Loyal Customers
+434,CUST-0454,Consumer,Asia-Pacific,India,Bengaluru,2024-03-10,2026-09-25,95,10,13533.54,13,Loyal Customers
+435,CUST-0455,Consumer,North America,USA,New York,2024-11-28,2026-10-31,59,7,10649.82,12,Champions
+436,CUST-0456,Consumer,Asia-Pacific,Singapore,Singapore,2024-04-16,2025-07-05,542,3,3869.14,6,Hibernating
+437,CUST-0457,Small Business,North America,Canada,Toronto,2024-03-21,2026-10-22,68,9,12796.8,12,Loyal Customers
+438,CUST-0458,Consumer,Europe,Germany,Berlin,2024-04-16,2026-12-26,3,5,2493.77,11,Loyal Customers
+439,CUST-0459,Small Business,Latin America,Colombia,Bogota,2024-02-09,2026-11-23,36,47,63323.13,14,Champions
+440,CUST-0460,Corporate,North America,Canada,Toronto,2024-04-24,2026-10-07,83,11,26301.81,13,Loyal Customers
+441,CUST-0461,Corporate,North America,USA,Chicago,2024-11-06,2026-07-12,170,5,9441.49,10,At Risk
+442,CUST-0462,Consumer,Europe,UK,London,2024-10-13,2026-04-02,271,6,17050.15,11,At Risk
+443,CUST-0463,Small Business,Europe,Netherlands,Amsterdam,2024-01-12,2026-12-19,10,3,6984.96,11,New / Promising
+444,CUST-0464,Consumer,Latin America,Colombia,Bogota,2024-06-11,2026-09-01,119,7,3419.84,10,Loyal Customers
+445,CUST-0465,Corporate,Latin America,Colombia,Bogota,2024-05-08,2025-06-03,574,4,7566.23,8,At Risk
+446,CUST-0466,Corporate,North America,USA,New York,2025-06-26,2026-08-04,147,3,5560.05,8,Hibernating
+447,CUST-0467,Corporate,North America,USA,San Francisco,2024-09-29,2025-12-31,363,4,3681.68,8,At Risk
+448,CUST-0468,Small Business,Asia-Pacific,India,Bengaluru,2024-12-25,2026-12-11,18,8,6056.57,13,Champions
+449,CUST-0469,Consumer,North America,USA,New York,2025-10-14,2025-10-14,441,1,2369.98,4,Hibernating
+450,CUST-0470,Corporate,Asia-Pacific,Australia,Sydney,2024-07-09,2026-12-23,6,10,12652.65,14,Champions
+451,CUST-0471,Consumer,Asia-Pacific,Australia,Sydney,2024-05-07,2026-11-12,47,7,7721.03,12,Champions
+452,CUST-0472,Corporate,North America,USA,New York,2025-03-08,2025-11-20,404,2,903.74,4,Hibernating
+453,CUST-0473,Consumer,Asia-Pacific,Singapore,Singapore,2026-06-10,2026-09-30,90,4,2213.61,8,Loyal Customers
+454,CUST-0474,Consumer,North America,USA,Chicago,2024-01-02,2026-12-01,28,10,9207.47,13,Champions
+455,CUST-0475,Consumer,Europe,Netherlands,Amsterdam,2025-02-17,2025-02-17,680,1,389.71,3,Hibernating
+456,CUST-0476,Consumer,Europe,Germany,Berlin,2024-04-19,2026-12-20,9,21,25297.68,15,Champions
+457,CUST-0477,Consumer,Europe,Germany,Berlin,2024-02-21,2026-06-13,199,8,19521.67,11,At Risk
+458,CUST-0478,Corporate,Asia-Pacific,Japan,Tokyo,2024-08-21,2026-11-21,38,8,3122.79,10,Loyal Customers
+459,CUST-0479,Corporate,Europe,Netherlands,Amsterdam,2024-06-23,2025-11-12,412,5,6524.41,9,At Risk
+460,CUST-0480,Consumer,Latin America,Brazil,Sao Paulo,2024-03-14,2026-05-29,214,4,3985.92,8,At Risk
+461,CUST-0481,Consumer,Latin America,Mexico,Mexico City,2025-05-21,2026-08-18,133,3,999.41,6,Hibernating
+462,CUST-0482,Consumer,Europe,Germany,Berlin,2024-10-29,2026-02-21,311,4,1742.34,7,At Risk
+463,CUST-0483,Corporate,North America,USA,San Francisco,2024-02-21,2025-10-30,425,4,1223.15,5,At Risk
+464,CUST-0484,Consumer,Asia-Pacific,Japan,Tokyo,2025-02-07,2026-11-12,47,7,6513.77,12,Champions
+465,CUST-0486,Consumer,North America,USA,New York,2024-07-16,2024-12-10,749,2,405.56,4,Hibernating
+466,CUST-0487,Corporate,Europe,Netherlands,Amsterdam,2024-01-11,2026-11-25,34,27,71175.97,14,Champions
+467,CUST-0488,Consumer,Europe,France,Paris,2024-01-07,2026-12-24,5,23,42232.87,15,Champions
+468,CUST-0489,Corporate,North America,USA,Chicago,2025-04-14,2025-12-28,366,2,4967.53,7,Hibernating
+469,CUST-0490,Corporate,Asia-Pacific,Australia,Sydney,2024-12-24,2026-05-30,213,3,2001.84,6,Hibernating
+470,CUST-0491,Corporate,North America,USA,San Francisco,2024-03-15,2026-04-06,267,4,4634.57,8,At Risk
+471,CUST-0492,Corporate,Asia-Pacific,Australia,Sydney,2024-12-28,2026-01-03,360,3,649.0,5,Hibernating
+472,CUST-0493,Corporate,Asia-Pacific,Singapore,Singapore,2024-04-24,2026-08-31,120,3,1869.24,7,Hibernating
+473,CUST-0494,Consumer,Asia-Pacific,Australia,Sydney,2024-05-28,2026-11-27,32,9,3692.23,12,Loyal Customers
+474,CUST-0495,Small Business,Europe,UK,London,2024-04-07,2026-12-01,28,14,23129.42,14,Champions
+475,CUST-0496,Corporate,North America,USA,New York,2024-07-01,2024-10-10,810,2,6080.11,7,Hibernating
+476,CUST-0497,Consumer,Asia-Pacific,Australia,Sydney,2024-02-15,2026-12-02,27,14,10530.81,13,Champions
+477,CUST-0498,Corporate,Asia-Pacific,Singapore,Singapore,2024-02-20,2026-10-29,61,18,28680.83,14,Champions
+478,CUST-0499,Consumer,Europe,Germany,Berlin,2025-01-07,2026-12-21,8,3,515.69,8,New / Promising
+479,CUST-0500,Corporate,Asia-Pacific,India,Bengaluru,2024-03-09,2026-09-06,114,4,11912.01,10,Loyal Customers
+480,CUST-0501,Corporate,North America,USA,New York,2024-02-13,2026-11-03,56,6,9882.38,12,Champions
+481,CUST-0502,Small Business,Asia-Pacific,India,Bengaluru,2024-09-29,2026-11-03,56,8,3826.68,11,Loyal Customers
+482,CUST-0503,Small Business,North America,USA,Chicago,2025-03-22,2026-05-04,239,2,2862.03,6,Hibernating
+483,CUST-0504,Corporate,North America,USA,Chicago,2024-06-17,2026-08-27,124,3,1449.89,7,Hibernating
+484,CUST-0505,Corporate,Europe,France,Paris,2024-06-19,2026-12-28,1,7,6109.61,13,Champions
+485,CUST-0506,Small Business,North America,Canada,Toronto,2025-04-02,2026-05-08,235,4,9204.31,9,At Risk
+486,CUST-0507,Consumer,North America,USA,Chicago,2024-02-04,2026-09-08,112,3,3758.68,8,Hibernating
+487,CUST-0508,Small Business,North America,USA,New York,2026-03-15,2026-03-15,289,1,287.33,4,Hibernating
+488,CUST-0509,Corporate,Europe,Germany,Berlin,2024-12-14,2025-08-25,491,2,2239.49,5,Hibernating
+489,CUST-0510,Consumer,Asia-Pacific,India,Bengaluru,2024-05-06,2026-11-10,49,3,427.43,7,New / Promising
+490,CUST-0511,Consumer,North America,USA,New York,2024-02-13,2026-12-28,1,112,119816.26,15,Champions
+491,CUST-0512,Small Business,Europe,France,Paris,2024-06-19,2026-11-26,33,7,4530.73,11,Loyal Customers
+492,CUST-0513,Consumer,Asia-Pacific,Australia,Sydney,2024-01-08,2026-12-27,2,6,4615.3,12,Loyal Customers
+493,CUST-0514,Consumer,North America,USA,New York,2024-02-15,2025-10-23,432,6,11917.01,9,At Risk
+494,CUST-0515,Consumer,North America,USA,San Francisco,2024-08-11,2026-12-05,24,7,9837.27,13,Champions
+495,CUST-0516,Consumer,Asia-Pacific,Australia,Sydney,2026-10-01,2026-10-01,89,1,140.45,5,Hibernating
+496,CUST-0517,Consumer,Asia-Pacific,Australia,Sydney,2026-02-01,2026-11-22,37,3,2140.28,8,New / Promising
+497,CUST-0518,Corporate,Europe,Netherlands,Amsterdam,2026-03-11,2026-11-12,47,3,10994.25,10,New / Promising
+498,CUST-0519,Consumer,Asia-Pacific,India,Bengaluru,2024-05-22,2024-05-22,951,1,1268.33,3,Hibernating
+499,CUST-0520,Small Business,North America,Canada,Toronto,2024-07-09,2026-03-13,291,2,299.42,5,Hibernating
+500,CUST-0521,Small Business,Europe,Germany,Berlin,2024-01-06,2026-12-25,4,37,48907.91,15,Champions
+501,CUST-0522,Consumer,Asia-Pacific,India,Bengaluru,2024-09-13,2026-11-01,58,7,6569.62,12,Champions
+502,CUST-0523,Consumer,North America,USA,Chicago,2026-01-20,2026-04-15,258,2,882.34,5,Hibernating
+503,CUST-0524,Corporate,Asia-Pacific,Singapore,Singapore,2025-03-22,2025-12-28,366,3,2272.58,6,Hibernating
+504,CUST-0525,Consumer,Europe,UK,London,2025-07-20,2026-06-09,203,2,354.34,5,Hibernating
+505,CUST-0526,Consumer,Asia-Pacific,India,Bengaluru,2024-03-30,2026-12-18,11,5,5523.43,12,Loyal Customers
+506,CUST-0527,Small Business,Europe,Germany,Berlin,2024-05-07,2026-12-02,27,4,1939.84,9,Loyal Customers
+507,CUST-0528,Small Business,North America,USA,San Francisco,2024-12-20,2026-12-08,21,7,9305.66,13,Champions
+508,CUST-0529,Small Business,North America,USA,San Francisco,2024-08-21,2025-03-06,663,4,1995.62,6,At Risk
+509,CUST-0530,Consumer,North America,USA,San Francisco,2024-08-20,2026-11-21,38,6,26498.22,13,Champions
+510,CUST-0531,Corporate,Asia-Pacific,Japan,Tokyo,2025-04-15,2026-09-14,106,3,1968.36,7,Hibernating
+511,CUST-0532,Corporate,North America,USA,Chicago,2024-03-07,2026-09-09,111,13,11168.86,12,Loyal Customers
+512,CUST-0534,Corporate,North America,USA,San Francisco,2025-12-06,2025-12-06,388,1,1660.46,4,Hibernating
+513,CUST-0535,Consumer,North America,USA,San Francisco,2026-11-06,2026-11-06,53,1,842.95,6,New / Promising
+514,CUST-0536,Consumer,Asia-Pacific,Japan,Tokyo,2025-03-22,2026-05-15,228,2,3104.65,6,Hibernating
+515,CUST-0537,Corporate,Europe,Germany,Berlin,2025-01-25,2026-12-06,23,5,4464.85,12,Loyal Customers
+516,CUST-0538,Consumer,Latin America,Colombia,Bogota,2024-09-12,2026-12-13,16,4,4917.5,11,Loyal Customers
+517,CUST-0539,Consumer,North America,USA,New York,2024-03-04,2025-10-19,436,6,6572.09,9,At Risk
+518,CUST-0540,Small Business,Europe,Netherlands,Amsterdam,2024-07-15,2026-06-19,193,2,1927.68,6,Hibernating
+519,CUST-0541,Small Business,Europe,UK,London,2024-02-08,2026-12-28,1,14,14800.18,15,Champions
+520,CUST-0542,Corporate,Europe,France,Paris,2025-03-31,2026-08-27,124,4,2318.97,8,Loyal Customers
+521,CUST-0543,Small Business,Asia-Pacific,India,Bengaluru,2024-12-22,2026-09-25,95,4,8277.76,10,Loyal Customers
+522,CUST-0544,Small Business,Latin America,Mexico,Mexico City,2024-03-10,2026-12-08,21,12,18064.77,15,Champions
+523,CUST-0545,Consumer,Asia-Pacific,Australia,Sydney,2024-08-15,2026-11-30,29,5,7547.32,12,Champions
+524,CUST-0546,Consumer,North America,USA,San Francisco,2024-03-23,2026-11-10,49,6,1973.76,10,Loyal Customers
+525,CUST-0547,Consumer,North America,Canada,Toronto,2024-10-21,2026-12-28,1,5,18027.62,14,Champions
+526,CUST-0548,Consumer,Europe,UK,London,2024-06-15,2025-07-18,529,6,14279.67,10,At Risk
+527,CUST-0549,Corporate,North America,USA,New York,2024-07-06,2026-08-18,133,4,8258.42,10,Loyal Customers
+528,CUST-0550,Consumer,Asia-Pacific,Japan,Tokyo,2024-12-09,2024-12-09,750,1,587.16,3,Hibernating
+529,CUST-0551,Corporate,Europe,France,Paris,2024-03-12,2026-11-16,43,23,47043.47,14,Champions
+530,CUST-0552,Consumer,Europe,Netherlands,Amsterdam,2024-07-01,2026-05-27,216,9,5794.14,10,At Risk
+531,CUST-0553,Consumer,Asia-Pacific,India,Bengaluru,2024-09-29,2026-11-01,58,6,10150.64,12,Champions
+532,CUST-0554,Small Business,Asia-Pacific,Australia,Sydney,2024-01-03,2025-03-15,654,5,2200.87,7,At Risk
+533,CUST-0555,Consumer,North America,USA,San Francisco,2026-07-10,2026-12-18,11,3,1327.46,8,New / Promising
+534,CUST-0556,Consumer,North America,Canada,Toronto,2024-03-28,2026-12-25,4,8,4112.94,12,Loyal Customers
+535,CUST-0557,Consumer,Europe,Netherlands,Amsterdam,2025-01-30,2026-11-24,35,4,6393.67,11,Loyal Customers
+536,CUST-0558,Corporate,Europe,France,Paris,2024-06-15,2026-10-15,75,3,1899.63,7,Hibernating
+537,CUST-0559,Corporate,North America,USA,San Francisco,2024-09-05,2026-01-13,350,3,1417.28,6,Hibernating
+538,CUST-0560,Corporate,Europe,France,Paris,2024-12-06,2026-12-20,9,4,2363.42,10,Loyal Customers
+539,CUST-0561,Consumer,Asia-Pacific,Japan,Tokyo,2026-10-31,2026-10-31,59,1,1659.89,7,New / Promising
+540,CUST-0562,Consumer,Asia-Pacific,Japan,Tokyo,2024-08-14,2026-01-08,355,3,414.33,5,Hibernating
+541,CUST-0563,Small Business,Europe,France,Paris,2024-05-28,2024-06-17,925,2,624.24,4,Hibernating
+542,CUST-0564,Corporate,Europe,Netherlands,Amsterdam,2025-01-03,2026-11-28,31,3,6203.76,10,New / Promising
+543,CUST-0565,Corporate,North America,Canada,Toronto,2024-05-23,2026-12-09,20,10,17129.4,15,Champions
+544,CUST-0566,Corporate,Europe,UK,London,2025-01-23,2026-11-25,34,3,1176.62,7,New / Promising
+545,CUST-0567,Small Business,North America,USA,Chicago,2024-05-25,2024-05-25,948,1,141.35,3,Hibernating
+546,CUST-0568,Consumer,Europe,UK,London,2024-01-04,2026-12-28,1,141,188668.63,15,Champions
+547,CUST-0569,Consumer,Asia-Pacific,India,Bengaluru,2024-05-30,2026-11-28,31,9,15439.63,14,Champions
+548,CUST-0570,Corporate,North America,USA,New York,2025-02-07,2026-11-27,32,3,1878.95,8,New / Promising
+549,CUST-0571,Consumer,North America,USA,Chicago,2025-09-30,2026-10-11,79,4,13675.28,11,Loyal Customers
+550,CUST-0572,Small Business,North America,USA,Chicago,2025-01-24,2025-01-24,704,1,1076.46,3,Hibernating
+551,CUST-0573,Corporate,Asia-Pacific,Singapore,Singapore,2024-06-14,2026-08-26,125,3,5803.66,8,Hibernating
+552,CUST-0574,Small Business,Europe,Netherlands,Amsterdam,2024-08-18,2024-11-30,759,3,1389.84,4,Hibernating
+553,CUST-0575,Small Business,North America,Canada,Toronto,2024-05-10,2026-03-20,284,3,25722.13,9,Hibernating
+554,CUST-0576,Corporate,Asia-Pacific,India,Bengaluru,2024-03-29,2025-08-04,512,2,1892.12,5,Hibernating
+555,CUST-0577,Small Business,Europe,France,Paris,2024-12-08,2026-12-27,2,7,12898.42,13,Champions
+556,CUST-0578,Corporate,Europe,France,Paris,2024-04-14,2025-10-16,439,3,4716.68,6,Hibernating
+557,CUST-0579,Small Business,Latin America,Mexico,Mexico City,2024-08-01,2026-06-04,208,7,1512.08,8,At Risk
+558,CUST-0580,Consumer,North America,USA,Chicago,2025-07-27,2026-10-26,64,4,6903.37,11,Loyal Customers
+559,CUST-0581,Corporate,North America,USA,Chicago,2024-08-26,2026-12-21,8,12,25428.9,15,Champions
+560,CUST-0582,Corporate,Europe,France,Paris,2024-02-04,2026-10-27,63,14,7823.59,13,Champions
+561,CUST-0583,Consumer,North America,USA,Chicago,2026-03-23,2026-12-05,24,2,609.8,8,New / Promising
+562,CUST-0584,Consumer,Asia-Pacific,Japan,Tokyo,2025-03-06,2026-12-01,28,2,895.54,7,New / Promising
+563,CUST-0585,Small Business,North America,Canada,Toronto,2025-06-30,2026-12-06,23,2,3130.74,9,New / Promising
+564,CUST-0586,Corporate,North America,USA,San Francisco,2024-01-02,2026-08-06,145,3,3309.19,8,Hibernating
+565,CUST-0587,Consumer,North America,Canada,Toronto,2025-11-05,2026-08-04,147,3,3021.4,7,Hibernating
+566,CUST-0588,Consumer,Europe,France,Paris,2024-08-14,2025-06-13,564,3,812.8,4,Hibernating
+567,CUST-0589,Consumer,North America,USA,New York,2024-04-02,2024-11-04,785,2,656.36,4,Hibernating
+568,CUST-0590,Consumer,North America,Canada,Toronto,2024-04-11,2026-11-06,53,15,35305.21,14,Champions
+569,CUST-0591,Small Business,Asia-Pacific,Japan,Tokyo,2024-01-11,2026-01-09,354,4,1761.29,7,At Risk
+570,CUST-0592,Consumer,North America,USA,San Francisco,2024-07-28,2024-07-28,884,1,2089.29,4,Hibernating
+571,CUST-0593,Consumer,North America,USA,Chicago,2024-01-28,2026-12-27,2,36,36767.03,15,Champions
+572,CUST-0594,Corporate,North America,USA,New York,2024-01-31,2026-05-06,237,4,4784.2,8,At Risk
+573,CUST-0595,Consumer,North America,USA,New York,2025-08-12,2025-09-06,479,2,26858.32,8,Hibernating
+574,CUST-0596,Consumer,North America,USA,San Francisco,2024-04-05,2026-12-14,15,5,2957.05,11,Loyal Customers
+575,CUST-0597,Corporate,Europe,Germany,Berlin,2024-01-05,2026-08-05,146,6,16601.57,12,Loyal Customers
+576,CUST-0598,Corporate,North America,USA,San Francisco,2024-01-24,2024-01-24,1070,1,4477.28,5,Hibernating
+577,CUST-0599,Small Business,Asia-Pacific,Singapore,Singapore,2024-07-30,2026-12-27,2,8,5512.17,12,Loyal Customers
+578,CUST-0600,Corporate,Latin America,Mexico,Mexico City,2024-07-16,2025-12-05,389,3,21323.45,8,Hibernating
+579,CUST-0601,Corporate,North America,Canada,Toronto,2025-03-12,2025-03-12,657,1,260.42,3,Hibernating
+580,CUST-0602,Small Business,North America,USA,San Francisco,2024-02-03,2025-12-21,373,3,524.19,4,Hibernating
+581,CUST-0603,Small Business,North America,USA,San Francisco,2024-05-23,2025-11-22,402,5,6013.42,9,At Risk
+582,CUST-0604,Corporate,Europe,UK,London,2024-01-05,2026-10-01,89,4,7575.76,10,Loyal Customers
+583,CUST-0605,Small Business,North America,USA,San Francisco,2025-09-07,2025-11-25,399,2,1759.19,5,Hibernating
+584,CUST-0606,Small Business,Asia-Pacific,Australia,Sydney,2024-01-22,2026-06-11,201,2,3444.64,7,Hibernating
+585,CUST-0607,Small Business,Asia-Pacific,Japan,Tokyo,2024-02-03,2026-03-28,276,3,2923.88,6,Hibernating
+586,CUST-0608,Consumer,Asia-Pacific,Australia,Sydney,2025-11-24,2026-11-14,45,2,408.83,7,New / Promising
+587,CUST-0609,Corporate,Europe,Netherlands,Amsterdam,2025-10-05,2025-10-25,430,2,1533.24,5,Hibernating
+588,CUST-0610,Consumer,Latin America,Mexico,Mexico City,2024-01-08,2026-12-27,2,147,224365.45,15,Champions
+589,CUST-0611,Corporate,North America,USA,Chicago,2024-03-23,2026-11-20,39,5,2332.48,10,Loyal Customers
+590,CUST-0612,Corporate,Europe,UK,London,2024-02-08,2026-12-10,19,3,375.23,8,New / Promising
+591,CUST-0613,Small Business,North America,Canada,Toronto,2024-05-21,2026-09-21,99,7,9081.29,11,Loyal Customers
+592,CUST-0614,Small Business,Latin America,Brazil,Sao Paulo,2024-08-16,2026-12-16,13,13,7956.3,14,Champions
+593,CUST-0615,Consumer,Europe,Netherlands,Amsterdam,2024-10-03,2026-12-07,22,11,11827.58,14,Champions
+594,CUST-0616,Corporate,Asia-Pacific,Australia,Sydney,2024-04-05,2025-12-19,375,3,1159.19,4,Hibernating
+595,CUST-0617,Corporate,North America,USA,Chicago,2025-09-11,2026-03-22,282,2,962.49,5,Hibernating
+596,CUST-0618,Consumer,Latin America,Colombia,Bogota,2025-08-31,2026-12-20,9,5,4419.72,12,Loyal Customers
+597,CUST-0619,Consumer,Europe,Netherlands,Amsterdam,2025-05-23,2026-05-29,214,3,2750.62,6,Hibernating
+598,CUST-0620,Consumer,Europe,UK,London,2024-11-23,2024-11-23,766,1,56.04,3,Hibernating
+599,CUST-0621,Small Business,Latin America,Brazil,Sao Paulo,2024-06-25,2026-07-27,155,5,3984.77,10,Loyal Customers
+600,CUST-0622,Corporate,Europe,UK,London,2024-03-06,2026-12-28,1,12,25340.53,15,Champions
+601,CUST-0623,Small Business,Europe,Netherlands,Amsterdam,2024-06-21,2024-12-06,753,2,826.56,4,Hibernating
+602,CUST-0625,Small Business,North America,USA,Chicago,2026-03-14,2026-03-14,290,1,171.0,4,Hibernating
+603,CUST-0626,Consumer,North America,USA,New York,2024-04-16,2026-12-05,24,6,19391.81,13,Champions
+604,CUST-0627,Small Business,North America,USA,New York,2024-02-02,2026-12-03,26,47,47243.99,14,Champions
+605,CUST-0628,Consumer,North America,USA,San Francisco,2025-08-15,2025-08-15,501,1,301.32,3,Hibernating
+606,CUST-0629,Corporate,Asia-Pacific,Singapore,Singapore,2024-12-12,2026-11-13,46,9,8274.75,13,Champions
+607,CUST-0630,Small Business,Europe,UK,London,2024-05-26,2026-11-17,42,9,6191.48,13,Champions
+608,CUST-0631,Small Business,North America,USA,San Francisco,2024-01-13,2026-11-26,33,17,34477.51,14,Champions
+609,CUST-0632,Small Business,Europe,Germany,Berlin,2024-03-10,2026-12-08,21,25,40956.62,15,Champions
+610,CUST-0633,Consumer,Europe,Germany,Berlin,2024-09-10,2026-09-16,104,9,17118.46,13,Loyal Customers
+611,CUST-0634,Consumer,Europe,Netherlands,Amsterdam,2024-06-03,2026-12-18,11,4,5969.48,12,Loyal Customers
+612,CUST-0635,Consumer,Latin America,Mexico,Mexico City,2025-10-17,2026-09-06,114,6,7538.26,11,Loyal Customers
+613,CUST-0636,Consumer,Latin America,Mexico,Mexico City,2025-01-01,2026-07-01,181,4,4833.92,8,At Risk
+614,CUST-0637,Corporate,Europe,UK,London,2024-02-25,2026-11-21,38,41,62561.39,14,Champions
+615,CUST-0638,Corporate,North America,USA,San Francisco,2024-08-12,2025-08-17,499,2,421.25,4,Hibernating
+616,CUST-0639,Small Business,Europe,UK,London,2026-03-05,2026-10-02,88,4,7277.58,10,Loyal Customers
+617,CUST-0640,Small Business,Europe,Netherlands,Amsterdam,2025-09-26,2026-09-28,92,4,3112.96,8,Loyal Customers
+618,CUST-0641,Corporate,Europe,UK,London,2024-01-02,2026-10-23,67,22,23856.74,13,Loyal Customers
+619,CUST-0642,Small Business,Europe,UK,London,2024-05-31,2026-02-14,318,3,5548.99,8,At Risk
+620,CUST-0643,Consumer,Europe,Netherlands,Amsterdam,2024-06-07,2025-12-27,367,3,5181.51,7,At Risk
+621,CUST-0644,Consumer,North America,Canada,Toronto,2024-04-07,2026-12-24,5,13,18609.31,15,Champions
+622,CUST-0645,Corporate,North America,USA,New York,2024-12-29,2026-12-22,7,2,2528.82,9,New / Promising
+623,CUST-0646,Small Business,North America,USA,Chicago,2024-03-15,2026-09-04,116,9,17858.78,13,Loyal Customers
+624,CUST-0647,Consumer,North America,USA,New York,2024-07-21,2026-01-03,360,6,2126.83,8,At Risk
+625,CUST-0648,Corporate,North America,USA,New York,2025-12-21,2026-09-20,100,4,5706.96,9,Loyal Customers
+626,CUST-0649,Corporate,Asia-Pacific,Japan,Tokyo,2024-03-15,2026-03-16,288,2,1044.74,5,Hibernating
+627,CUST-0650,Consumer,Europe,UK,London,2024-01-08,2026-05-08,235,3,8930.28,9,At Risk

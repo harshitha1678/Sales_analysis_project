@@ -1,0 +1,216 @@
+{
+  "data_audit": {
+    "raw_rows": 5235,
+    "raw_columns": 21,
+    "duplicate_rows_found": 35,
+    "missing_values_before": {
+      "Region": 19,
+      "Sales_Rep": 12,
+      "Discount": 22,
+      "Payment_Method": 15
+    },
+    "rows_after_dedup": 5200,
+    "missing_values_after": 0,
+    "clean_rows": 5200,
+    "clean_columns": 34
+  },
+  "date_range": {
+    "start": "2024-01-01",
+    "end": "2026-12-28"
+  },
+  "kpis": {
+    "total_revenue": 6940102.96,
+    "total_cost": 4770349.4,
+    "total_profit": 2169753.56,
+    "overall_profit_margin_pct": 31.26,
+    "total_orders": 5200,
+    "total_customers": 627,
+    "total_units_sold": 24180,
+    "avg_order_value": 1334.64,
+    "avg_discount_pct": 9.65,
+    "loss_making_orders": 17,
+    "loss_making_pct": 0.33
+  },
+  "numpy_stats": {
+    "revenue_mean": 1334.64,
+    "revenue_median": 498.53,
+    "revenue_std": 2345.52,
+    "revenue_p25": 206.95,
+    "revenue_p75": 1400.89,
+    "revenue_p90": 3208.42,
+    "revenue_iqr_outliers": 525,
+    "profit_zscore_outliers": 120,
+    "discount_profit_corr": -0.09,
+    "quantity_revenue_corr": 0.44
+  },
+  "yearly_performance": {
+    "2024": {
+      "revenue": 2135520.06,
+      "profit": 665354.53,
+      "orders": 1518,
+      "margin_pct": 31.16,
+      "yoy_growth_pct": null
+    },
+    "2025": {
+      "revenue": 2259814.8,
+      "profit": 700696.31,
+      "orders": 1755,
+      "margin_pct": 31.01,
+      "yoy_growth_pct": 5.82
+    },
+    "2026": {
+      "revenue": 2544768.1,
+      "profit": 803702.72,
+      "orders": 1927,
+      "margin_pct": 31.58,
+      "yoy_growth_pct": 12.61
+    }
+  },
+  "highlights": {
+    "top_category_by_revenue": "Technology",
+    "top_region_by_revenue": "North America",
+    "top_product_by_profit": "NovaPhone 15 Pro",
+    "top_sales_rep_by_revenue": "Marcus Reed",
+    "rfm_champions_count": 136,
+    "rfm_at_risk_count": 84
+  },
+  "forecast_model": {
+    "monthly_trend_slope": 2543.66,
+    "in_sample_rmse": 26437.62,
+    "in_sample_mape_pct": 10.74,
+    "next_6_months_total_forecast": 1302066.56,
+    "months": [
+      {
+        "Year_Month": "2027-01",
+        "Forecast_Rev": 226141.87,
+        "Lower_CI": 192301.71,
+        "Upper_CI": 259982.03
+      },
+      {
+        "Year_Month": "2027-02",
+        "Forecast_Rev": 132955.63,
+        "Lower_CI": 99115.48,
+        "Upper_CI": 166795.79
+      },
+      {
+        "Year_Month": "2027-03",
+        "Forecast_Rev": 234504.36,
+        "Lower_CI": 200664.2,
+        "Upper_CI": 268344.51
+      },
+      {
+        "Year_Month": "2027-04",
+        "Forecast_Rev": 207042.24,
+        "Lower_CI": 173202.08,
+        "Upper_CI": 240882.4
+      },
+      {
+        "Year_Month": "2027-05",
+        "Forecast_Rev": 240830.08,
+        "Lower_CI": 206989.92,
+        "Upper_CI": 274670.24
+      },
+      {
+        "Year_Month": "2027-06",
+        "Forecast_Rev": 260592.38,
+        "Lower_CI": 226752.22,
+        "Upper_CI": 294432.54
+      }
+    ]
+  },
+  "discount_impact": {
+    "0% (Full Price)": {
+      "orders": 1501,
+      "revenue": 1511333.43,
+      "profit": 596197.77,
+      "margin_pct": 39.45,
+      "loss_orders": 0
+    },
+    "1%\u201310%": {
+      "orders": 1901,
+      "revenue": 2802483.29,
+      "profit": 947846.92,
+      "margin_pct": 33.82,
+      "loss_orders": 0
+    },
+    "11%\u201320%": {
+      "orders": 1356,
+      "revenue": 2146671.3,
+      "profit": 554988.45,
+      "margin_pct": 25.85,
+      "loss_orders": 0
+    },
+    ">20% (Deep)": {
+      "orders": 442,
+      "revenue": 479614.94,
+      "profit": 70720.42,
+      "margin_pct": 14.75,
+      "loss_orders": 17
+    }
+  },
+  "correlations": {
+    "Quantity": {
+      "Quantity": 1.0,
+      "Unit_Price": -0.089,
+      "Discount": 0.187,
+      "Revenue": 0.44,
+      "Cost": 0.404,
+      "Profit": 0.488,
+      "Shipping_Days": 0.005
+    },
+    "Unit_Price": {
+      "Quantity": -0.089,
+      "Unit_Price": 1.0,
+      "Discount": 0.006,
+      "Revenue": 0.64,
+      "Cost": 0.646,
+      "Profit": 0.535,
+      "Shipping_Days": -0.024
+    },
+    "Discount": {
+      "Quantity": 0.187,
+      "Unit_Price": 0.006,
+      "Discount": 1.0,
+      "Revenue": 0.045,
+      "Cost": 0.087,
+      "Profit": -0.09,
+      "Shipping_Days": 0.002
+    },
+    "Revenue": {
+      "Quantity": 0.44,
+      "Unit_Price": 0.64,
+      "Discount": 0.045,
+      "Revenue": 1.0,
+      "Cost": 0.989,
+      "Profit": 0.895,
+      "Shipping_Days": -0.011
+    },
+    "Cost": {
+      "Quantity": 0.404,
+      "Unit_Price": 0.646,
+      "Discount": 0.087,
+      "Revenue": 0.989,
+      "Cost": 1.0,
+      "Profit": 0.82,
+      "Shipping_Days": -0.011
+    },
+    "Profit": {
+      "Quantity": 0.488,
+      "Unit_Price": 0.535,
+      "Discount": -0.09,
+      "Revenue": 0.895,
+      "Cost": 0.82,
+      "Profit": 1.0,
+      "Shipping_Days": -0.009
+    },
+    "Shipping_Days": {
+      "Quantity": 0.005,
+      "Unit_Price": -0.024,
+      "Discount": 0.002,
+      "Revenue": -0.011,
+      "Cost": -0.011,
+      "Profit": -0.009,
+      "Shipping_Days": 1.0
+    }
+  }
+}

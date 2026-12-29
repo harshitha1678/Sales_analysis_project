@@ -1,0 +1,103 @@
+// ============================================================================
+// Sales Data Analysis — Production DAX Measures Library
+// Import into Power BI Desktop in a dedicated `_Measures` table
+// Star Schema: fact_sales -> dim_date, dim_products, dim_customers
+// ============================================================================
+
+// --- Core KPI Measures ---
+Total Revenue = SUM(fact_sales[Revenue])
+
+Total Cost = SUM(fact_sales[Cost])
+
+Total Profit = SUM(fact_sales[Profit])
+
+Gross Sales = SUM(fact_sales[Gross_Sales])
+
+Total Discount Amount = SUM(fact_sales[Discount_Amount])
+
+Profit Margin % =
+DIVIDE([Total Profit], [Total Revenue], 0)
+
+Avg Discount % =
+AVERAGE(fact_sales[Discount])
+
+Total Orders =
+DISTINCTCOUNT(fact_sales[Order_ID])
+
+Total Units Sold =
+SUM(fact_sales[Quantity])
+
+Active Customers =
+DISTINCTCOUNT(fact_sales[Customer_Key])
+
+Avg Order Value =
+DIVIDE([Total Revenue], [Total Orders], 0)
+
+Avg Shipping Days =
+AVERAGE(fact_sales[Shipping_Days])
+
+Loss Making Orders =
+CALCULATE([Total Orders], fact_sales[Profit] < 0)
+
+Loss Making Order % =
+DIVIDE([Loss Making Orders], [Total Orders], 0)
+
+// --- Time Intelligence Measures (Requires dim_date marked as Date Table) ---
+Revenue YTD =
+TOTALYTD([Total Revenue], dim_date[Date])
+
+Revenue PY =
+CALCULATE([Total Revenue], SAMEPERIODLASTYEAR(dim_date[Date]))
+
+Revenue YoY Growth % =
+DIVIDE([Total Revenue] - [Revenue PY], [Revenue PY], BLANK())
+
+Profit PY =
+CALCULATE([Total Profit], SAMEPERIODLASTYEAR(dim_date[Date]))
+
+Profit YoY Growth % =
+DIVIDE([Total Profit] - [Profit PY], [Profit PY], BLANK())
+
+Revenue PM =
+CALCULATE([Total Revenue], DATEADD(dim_date[Date], -1, MONTH))
+
+Revenue MoM Growth % =
+DIVIDE([Total Revenue] - [Revenue PM], [Revenue PM], BLANK())
+
+Revenue Rolling 3M Avg =
+AVERAGEX(
+    DATESINPERIOD(dim_date[Date], MAX(dim_date[Date]), -3, MONTH),
+    [Total Revenue]
+)
+
+// --- Contribution & Ranking Measures ---
+Revenue % of Total =
+DIVIDE(
+    [Total Revenue],
+    CALCULATE([Total Revenue], ALLSELECTED(dim_products)),
+    0
+)
+
+Product Profit Rank =
+RANKX(
+    ALL(dim_products[Product_Name]),
+    [Total Profit],
+    ,
+    DESC,
+    DENSE
+)
+
+Top 10 Products Revenue =
+CALCULATE(
+    [Total Revenue],
+    TOPN(10, ALL(dim_products[Product_Name]), [Total Revenue], DESC)
+)
+
+// --- Conditional Formatting Helper ---
+Margin Status Color =
+SWITCH(
+    TRUE(),
+    [Profit Margin %] >= 0.30, "#2A9D8F",
+    [Profit Margin %] >= 0.20, "#F4A261",
+    "#E76F51"
+)
